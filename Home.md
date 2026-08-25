@@ -18,6 +18,6 @@ Two refinements. A calibrated RC can sit near nominal, so a second pass takes 64
 
 Then the same measurement hourly, latching a fault flag your product can surface.
 
-Cost
+# Cost
 
 One `RTC`, one `TIMER`, one DPPI channel, no pins. HFXO on for the gate duration only.
